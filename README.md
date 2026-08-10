@@ -44,13 +44,13 @@ O projeto apresenta exemplos simples e práticos para visualizar as diferenças 
 
 1. Clone este repositório.
 2. Abra o arquivo `index.html` no navegador.
+4. git clone https://github.com/miguelpalma26/Display.git
 3. Explore os exemplos e altere o CSS para observar o comportamento dos elementos.
 
 ## 📖 Objetivo de aprendizado
 
 Este projeto faz parte dos meus estudos de HTML e CSS, com foco em compreender os fundamentos de layout e posicionamento de elementos.
 
-```
-```
+```bash
 
-Se quiser, também posso deixar o README com uma aparência mais **profissional para portfólio**, incluindo badges, screenshots, demonstrações e uma seção de cada `display`.
+git clone https://github.com/miguelpalma26/Display.git
