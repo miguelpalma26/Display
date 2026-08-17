@@ -1,0 +1,65 @@
+/* Reset */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilizar a TAG Body */
+
+body{
+    background-color:lightgrey;
+    width: 100vw;
+    height: 100vh;
+}
+
+.content-header{
+    width: 100%;
+    height: 33%;
+    background-color:azure;
+
+    display: flex;
+    /* Alinhar na vertical */
+    align-items: center;
+    /* Alinhar na horizontal */
+    justify-content: center;
+}
+
+/* Estilizar um elemento através da classe */
+
+.banner-header{
+    width: 90%;
+    height: 75%;
+    background-color: bisque;
+}
+
+.hero-content{
+    width: 100%;
+    height: 66%;
+    background-color: blanchedalmond;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+.hero-content--left{
+    width: 33%;
+    height: 80%;
+    background-color: blueviolet;
+}
+
+.hero-content--center{
+    width: 33%;
+    height: 80%;
+    background-color:aquamarine;
+}
+
+.hero-content--right{
+    width: 33%;
+    height: 80%;
+    background-color:brown;
+}
