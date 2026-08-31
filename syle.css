@@ -6,12 +6,21 @@
     box-sizing: border-box;
 }
 
+:root{
+    --bg-color-containe: #22aaff;
+    --banana: blanchedalmond;
+
+    --fonte-padrão: Arial;
+
+    --border-header-container: 2px solid red;
+}
+
 html {
     font-family: Verdana, sans-serif;
 }
 
 .container {
-    background-color: #2c2c2c;
+    background-color: var(--bg-color-containe);
     width: 300px;
     height: 300px;
     font-family: 'Courier New', Courier, monospace;
