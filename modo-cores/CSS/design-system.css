@@ -20,10 +20,10 @@
     --color-rgb-6: rgb(255, 0, 255);
 
     /* Paleta do Sistema CMYK (Simulado em RGB/Hex) */
-    --color-cmyk-1: #e60000; 
-    --color-cmyk-2: #006b00; 
-    --color-cmyk-3: #0000ae; 
-    --color-cmyk-4: #dfdf05; 
-    --color-cmyk-5: #03e6e6; 
+    --color-cmyk-1: #e60000;
+    --color-cmyk-2: #006b00;
+    --color-cmyk-3: #0000ae;
+    --color-cmyk-4: #dfdf05;
+    --color-cmyk-5: #03e6e6;
     --color-cmyk-6: #d900d9;
 }
