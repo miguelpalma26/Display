@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.conteudo-principal {
+    height: 20vh;
+    width: 100%;
+    background-color: aquamarine;
+    color: cadetblue;
+}
+
+.conteudo-principal__titulo {
+    border: 2px solid black;
+    width: 1440px;
+    height: 162.5px;
+}
+
+.conteudo-principal__receita {
+    display: flex;
+    border: 2px solid black;
+}
