@@ -1,0 +1,7 @@
+<section>
+    <h1>Conheça nossas marcas</h1>
+    <div>
+        <span>Imagem</span>
+    </div>
+    <h2>Kaiak</h2>
+</section>
