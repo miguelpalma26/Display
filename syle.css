@@ -102,6 +102,27 @@ html {
     line-height: 30px;
 }
 
+.sumario details{
+    border: 2px solid #fff;
+    width: 50%;
+    margin-left: 25px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.sumario summary {
+    background: #22aaff;
+    color: aquamarine;
+    width: 50%;
+    height: 40px;
+}
+
+.sumario p {
+    color: blue;
+    background: greenyellow;
+    line-height: 40px;
+}
+
 /* Display none: não aparece na tela
 Display inline: elementos são em linhas não aceita largura e altura 
 (ocupa apenas o seu espaço)
