@@ -1,5 +1,6 @@
 @import url(./reset.css);
 @import url(./design-system.css);
+@import url(./color-bars.css);
 
 .color-section {
     display: flex;
@@ -68,94 +69,4 @@
     transform: scaleX(1.02);
     z-index: 10;
     box-shadow: 0px 0px 30px rgba(51, 50, 50, 0.3);
-}
-
-.color-section__bar--rgb-1 {
-    background-color: var(--color-rgb-1);
-    width: 14.5%;
-}
-
-.color-section__bar--rgb-2 {
-    background-color: var(--color-rgb-2);
-    width: 14.5%;
-}
-
-.color-section__bar--rgb-3 {
-    background-color: var(--color-rgb-3);
-    width: 14.5%;
-}
-
-.color-section__bar--rgb-4 {
-    background-color: var(--color-rgb-4);
-    width: 14.5%;
-}
-
-.color-section__bar--rgb-5 {
-    background-color: var(--color-rgb-5);
-    width: 14.5%;
-}
-
-.color-section__bar--rgb-6 {
-    background-color: var(--color-rgb-6);
-    width: 14.5%;
-}
-
-.color-section__bar--cmyk-1 {
-    background-color: var(--color-cmyk-1);
-    width: 14.5%;
-}
-
-.color-section__bar--cmyk-2 {
-    background-color: var(--color-cmyk-2);
-    width: 14.5%;
-}
-
-.color-section__bar--cmyk-3 {
-    background-color: var(--color-cmyk-3);
-    width: 14.5%;
-}
-
-.color-section__bar--cmyk-4 {
-    background-color: var(--color-cmyk-4);
-    width: 14.5%;
-}
-
-.color-section__bar--cmyk-5 {
-    background-color: var(--color-cmyk-5);
-    width: 14.5%;
-}
-
-.color-section__bar--cmyk-6 {
-    background-color: var(--color-cmyk-6);
-    width: 14.5%;
-}
-
-.color-section__bar--netflix-1 {
-    background-color: var(--color-netflix-1);
-    width: 14.5%;
-}
-
-.color-section__bar--netflix-2 {
-    background-color: var(--color-netflix-2);
-    width: 14.5%;
-}
-
-.color-section__bar--netflix-3 {
-    background-color: var(--color-netflix-3);
-    width: 14.5%;
-}
-
-.color-section__bar--spotify-1 {
-    background-color: var(--color-spotify-1);
-    width: 14.5%;
-}
-
-.color-section__bar--spotify-2 {
-    background-color: var(--color-spotify-2);
-    width: 14.5%;
-}
-
-.color-section__bar--spotify-3 {
-    background-color: var(--color-spotify-3);
-    width: 14.5%;
 }
