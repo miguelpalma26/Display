@@ -1,110 +1,42 @@
+@import url(./variables.css);
 @import url(./reset.css);
 
-body {
-    padding: 20px;
-    background-color: olive;
-    color: white;
-    font-family: Arial, sans-serif;
-    height: 300vh;
+.header {
+
 }
 
-/* Base style for mobile devices */
-body {
-    background-color: olive;
-    color: white;
+.header__brand {
+
 }
 
-h1 {
-    text-align: center;
-    margin-bottom: 20px;
+.header__title {
+
 }
 
-.container {
-    display: flex;
-    gap: 15px;
-    justify-content: center;
-    flex-wrap: wrap;
+.nav {
+
 }
 
-.box {
-    width: 100%;
-    max-width: 400px;
-    height: 200px;
-    background-color: black;
+.nav__list {
+
 }
 
-.container-position {
-    margin-top: 15px;
-    width: 100%;
-    height: 600px;
-    border: 2px solid red;
-    position: relative;
+.nav__item {
+
 }
 
-.filho-tamanho{
-    position: absolute;
-    width: 200px;
-    height: 200px;
-    background-color: blueviolet;
+.nav__link {
+
 }
 
-.filho01__container-position {
-    top: 0;
-    left: 0;
+.nav__link:hover {
+
 }
 
-.filho02__container-position {
-    top: 0;
-    right: 0;
+.nav__link:focus {
+    
 }
 
-.filho03__container-position {
-    bottom: 0;
-    left: 0;
-}
+.footer {
 
-.filho04__container-position {
-    bottom: 0;
-    right: 0;
-}
-
-.whats {
-    width: 75px;
-    height: 75px;
-    background-color: rgb(47, 255, 47);
-    border-radius: 50%;
-    border: 5px solid #fff;
-    position: fixed;
-    bottom: 100px;
-    right: 60px;
-}
-
-.whats img{
-    width: 100%;
-    height: 100%;
-}
-
-/* For devices with a minimum width of 768px (Medium) */
-@media (min-width: 768px) {
-    body {
-        background-color: blue;
-        color: white;
-    }
-
-    .box {
-        width: 45%;
-        max-width: 600px;
-    }
-}
-
-/* For devices with a minimum width of 992px (Large) */
-@media (min-width: 992px) {
-    body {
-        background-color: tan;
-        color: black;
-    }
-
-    .box {
-        width: 300px;
-    }
 }
