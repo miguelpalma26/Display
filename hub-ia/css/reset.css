@@ -5,6 +5,8 @@
 }
 
 html {
+    /* define que 1rem = 10px (preservando acessibilidade) */
+    font-size: 62.5%;
     scroll-behavior: smooth;
     font-family: var(--font-main);
     background-color: var(--color-bg-body);
@@ -12,6 +14,8 @@ html {
 }
 
 body {
+    /* garante o texto base do documento em 16px (1.6rem) */
+    font-size: var(--font-size-base);
     padding-top: var(--header-height);
     padding-bottom: var(--footer-height);
     line-height: 1.6;
@@ -24,7 +28,6 @@ ol {
 
 a {
     text-decoration: none;
-    /* Herdar as cores do pai */
     color: inherit;
 }
 
@@ -36,7 +39,6 @@ img {
 
 mark {
     background-color: var(--color-highlight);
-    /* Não existe!*/
     padding: 2px 6px;
     border-radius: 4px;
 }
