@@ -31,8 +31,6 @@
     font-weight: 700;
 }
 
-.nav {}
-
 .nav__list {
 
     display: flex;
@@ -61,8 +59,7 @@
     transition: color 0.3s ease, background-color 0.3s ease, transform 0.2s ease;
 }
 
-.nav__link:hover {}
-
+.nav__link:hover,
 .nav__link:focus {
 
     background-color: var(--color-primary);
